@@ -1,0 +1,1 @@
+The purpose and direction of Designspek has gradually shifted through exploration of implementation and opportunities availed through advances in tooling. In context, the original inspiration stemmed from the developer experience(DX) of CSS-in-JS solutions combined with pre-processor-like optimizations realized through combined implementation of Svelte compilation and SSR. 
